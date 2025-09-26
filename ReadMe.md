@@ -1,10 +1,13 @@
-Overview
-This repository contains the solution for implementing a Logistic Regression model for binary classification using the Breast Cancer Wisconsin (Diagnostic) Dataset (data.csv).
+ Logistic Regression Model
 
-Key Highlights 
-Full ML Pipeline: Covers data preparation, scaling, training, and evaluation.
+1. Project Summary
 
-Custom Data Fix: Includes a manual file reading loop (DELIMITER = '...') in logistic_regression.py to overcome persistent file delimiter errors.
+Implemented a Logistic Regression model for binary classification using the Breast Cancer Wisconsin Dataset (data.csv). Focus was on building a robust pipeline and evaluating performance.
 
-Evaluation: Calculates and displays the Confusion Matrix, Precision, Recall, and ROC-AUC.
+2. Key Features
 
+Full ML Pipeline: Data prep, scaling, training, and evaluation.
+
+Data Fix: Includes a manual file reading loop in logistic_regression.py to overcome file delimiter errors.
+
+Evaluation: Reports Confusion Matrix, Recall, and ROC-AUC.
